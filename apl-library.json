@@ -1,20 +1,20 @@
 {
-  "name": "pytest_rabbitmq",
-  "package": "pytest-rabbitmq",
-  "version": "1.0.0",
-  "title": "مكتبة pytest_rabbitmq — مكتبة pytest_rabbitmq للغة APL للغة APL",
-  "description": "مكتبة pytest_rabbitmq للغة APL. كلمات عربية للغة APL تلف حزمة pytest_rabbitmq.",
-  "entry": "pytest_rabbitmq_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "pytest-rabbitmq"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "pytest_rabbitmq"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-pytest_rabbitmq"
+ "name": "pytest_rabbitmq",
+ "package": "pytest-rabbitmq",
+ "version": "1.0.0",
+ "title": "مكتبة pytest_rabbitmq للغة APL",
+ "description": "مكتبة pytest_rabbitmq للغة APL. كلمات عربية للغة APL تلف حزمة pytest_rabbitmq.",
+ "entry": "pytest_rabbitmq_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "pytest-rabbitmq"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "pytest_rabbitmq"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-pytest_rabbitmq"
 }
